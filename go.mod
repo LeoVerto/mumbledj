@@ -11,7 +11,7 @@ require (
 	github.com/sirupsen/logrus v1.10.2
 	github.com/spf13/viper v1.21.0
 	github.com/stretchr/testify v1.12.1
-	github.com/urfave/cli/v3 v3.16.3
+	github.com/urfave/cli/v3 v3.17.1
 )
 
 require (
